@@ -1,0 +1,15 @@
+[Unit]
+Description=Monitor térmico do Avell
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/avell-termico --gapplication-service
+Restart=on-failure
+RestartSec=6
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

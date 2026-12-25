@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor térmico
+Comment=Temperaturas e histórico do processador, da GPU NVIDIA, do SSD e do Wi-Fi
+Exec=/usr/bin/avell-termico
+Icon=avell-termico
+Terminal=false
+StartupNotify=true
+Categories=System;Monitor;
+Keywords=CPU;GPU;temperatura;sensores;Avell;SSD;NVIDIA;Intel;
